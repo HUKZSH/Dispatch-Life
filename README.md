@@ -1,13 +1,13 @@
 # Dispatch Life
 
-Jobs, car showrooms and a garage for GTA VI story mode on Larp.
+Jobs, car showrooms and a garage for GTA VI story mode on Larp. Made by HUKZSH.
 
 It is a single DLL with its own menu on F4. You don't need a mod menu or any other mod to run it.
 
 ## Install
 
 1. Close the game and back up your saves.
-2. Download `DispatchLife-4.0.0.zip` from the [latest release](../../releases/latest) and extract it.
+2. Download the `DispatchLife` ZIP from the [latest release](../../releases/latest) and extract it.
 3. Copy `hid.dll` into Larp's `bin` folder, next to `larp.exe`. Keep the file name, it won't load under another one.
 4. Start the game, load into story mode and press F4.
 
@@ -75,6 +75,12 @@ It works next to Menyoo DX12 3.1.4. Use it in story mode only.
 ## Reporting a bug
 
 Open an issue, say what you were doing, and attach `bin\DispatchLife\log.txt`.
+
+## License
+
+Free for personal use. Please don't upload it anywhere else, sell it, change it or say you made it. Share the link to this page instead. Videos and screenshots are welcome. The full terms are in [LICENSE.txt](LICENSE.txt).
+
+This page is the only official download.
 
 ## Credits
 

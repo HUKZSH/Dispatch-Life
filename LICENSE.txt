@@ -1,0 +1,23 @@
+Dispatch Life
+Copyright (c) 2026 HUKZSH. All rights reserved.
+
+You may:
+- download and use Dispatch Life for free, for yourself
+- show it in videos, streams and screenshots, also if you earn money with them
+- share it by linking to https://github.com/HUKZSH/Dispatch-Life
+
+Without written permission from HUKZSH you may not:
+- upload the files anywhere else, also not as part of a mod pack or launcher
+- sell them, or put them behind a paywall, a paid link or a required donation
+- publish a changed version
+- remove or change the author's name, or say or suggest that you made it
+
+If you want to do one of these things, ask first by opening an issue on the
+GitHub page.
+
+These terms cover the author's own work in Dispatch Life. The game, Larp and
+Menyoo belong to their owners. They do not take away rights that the law or
+the GitHub Terms of Service give you.
+
+Dispatch Life is provided "as is", without any warranty. You use it at your own
+risk, and the author is not liable for any damage or lost saves.
